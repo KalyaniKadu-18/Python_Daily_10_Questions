@@ -89,5 +89,15 @@
 # else:
 #     print("Not Anagram")
 
-
+#Q10. Check Unique Characters
+# str = 'python'
+# unique = []
+# for i in str:
+#     if i not in unique:
+#         unique.append(i)
+#     else:
+#         print("Duplicate characters found")
+#         break
+# else:
+#     print("All characters are unique")    
 
