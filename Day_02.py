@@ -99,5 +99,4 @@
 #         print("Duplicate characters found")
 #         break
 # else:
-#     print("All characters are unique")    
-
+#     print("All characters are unique")
